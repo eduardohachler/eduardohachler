@@ -12,5 +12,5 @@ I am an Electrical Engineering undergraduate student at **UFRGS** (Federal Unive
 * **[GIMSCOP Dashboard](https://github.com/eduardohachler/dashboard_gimscop-branch):** Python data visualization and monitoring tools developed for industrial/energy research.
 
 #### 📫 Connect
-* **LinkedIn:** [linkedin.com/in/seu-perfil](https://linkedin.com)
+* **LinkedIn:** [linkedin.com/in/eduardo-l-hachler](https://linkedin.com/in/eduardo-l-hachler)
 * **Languages:** Portuguese (Native), English (C1), French (B2)
